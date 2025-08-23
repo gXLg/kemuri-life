@@ -6,7 +6,7 @@
 
     <!-- Facebook Meta Tags -->
     <meta property="og:title" content="Kemuri Craft">
-    <meta property="og:description" content="Join Kemuri Craft - the Minecraft Anarchy Server">
+    <meta property="og:description" content="Join Kemuri Craft - the Minecraft Server">
     <meta property="og:image" content="https://kemuri.life/static/icon.png">
     <meta property="og:url" content="">
     <meta property="og:site_name" content="">
@@ -15,7 +15,7 @@
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Kemuri Craft">
-    <meta name="twitter:description" content="Join Kemuri Craft - the Minecraft Anarchy Server">
+    <meta name="twitter:description" content="Join Kemuri Craft - the Minecraft Server">
     <meta name="twitter:image" content="https://kemuri.life/static/icon.png">
 
     <meta name="theme-color" content="#000001">
@@ -42,12 +42,23 @@
       }
 
       #content {
-        margin-top: 30px;
-        margin-bottom: 30px;
-        margin-left: 20%;
-        margin-right: 20%;
         text-align: center;
       }
+
+      /* mobile */
+      @media screen and (max-width: 1000px) {
+        #content {
+          margin: 30px 10% 30px 10%;
+        }
+      }
+
+      /* desktop */
+      @media screen and (min-width: 1001px) {
+        #content {
+          margin: 30px 20% 30px 20%;
+        }
+      }
+
 
       div:not(#content) {
         text-align: left;
@@ -64,41 +75,85 @@
     <div id="content">
       <h1>Kemuri Craft</h1>
       <img src="/static/icon.png" height="200">
-      <h2>Let the Chaos begin!</h2>
+      <h2>Enjoy the experience</h2>
 
       <div>
         <h3>About</h3>
-        Kemuri Craft is an Anarchy Minecraft server,
-        with as much freedom as possible.
+        Inspired by old-school survival servers and the concept of anarchy servers,
+        <b>Kemuri Craft</b> is a unique Minecraft server offering a rare experience
+        of a friendly community and a free playstyle.
+        <br>
+        Kemuri Craft gives you as much freedom as possible, while
+        keeping the community safe and friendly.
+        <br>
         There are no world vipes, the gameplay is pure vanilla,
         and there are no pesky anti-cheats.
+        
       </div>
 
       <div>
         <h3>How to play?</h3>
-        Kemuri Craft is hosted on my laptop without a public address.
+        Kemuri Craft is hosted on my PC without a public address.
+        The server will be offline most of the time, except when I
+        am streaming my gameplay or just play on the server.
+        <br>
         In order to connect to Kemuri Craft:
         <ol>
           <li>Use Minecraft Java, version 1.21.5, no need for a Minecraft license</li>
           <li>Install the following mod (e.g. from Modrinth): <a href="https://modrinth.com/mod/modflared">Modflared</a></li>
           <li>Create a new server with the address "play.kemuri.life"</li>
-          <li>Join and enjoy the Chaos!</li>
+          <li>Join and enjoy the freedom!</li>
         </ol>
       </div>
       
       <div>
         <h3>Rules</h3>
-        Since the server is a pure Anarchy you are allowed to do basically anything.
-        There are some things which are not welcome, though:
-        <ul>
-          <li>Spawn-killing players</li>
+        To make the experience enjoyable for everybody, these rules
+        have to be followed by every player without any exceptions.
+        <br>
+        <br>
+
+        1. Client modifications of category "Quality of Life" are allowed,
+        as long as they are limited to:
+        <ol>
+          <li>Visual tools (e.g. XRay, Tracers, Minimap, etc.)</li>
+          <li>Calculators (e.g. Seed Cracker)</li>
+          <li>Automation tools (e.g. Baritone)</li>
+          <li>KillAura, only for AFK farming</li>
+          <li>Freecam, including Interaction Mode</li>
+        </ol>
+
+        2. Following modifications are not allowed:
+        <ol>
+          <li>Mods which can cause lag on the server (e.g. Nuker)</li>
+          <li>Movement hacks (e.g. Fly, NoFall)</li>
+          <li>Combat hacks (e.g. KillAura, Reach)</li>
+        </ol>
+        The rules are not limited to the categories listed here.
+        If you are unsure about used mods, just ask the admin in the game chat.
+        <br>
+        <br>
+
+        3. Following behaviour is prohibited:
+        <ol>
+          <li>Killing players and griefing</li>
           <li>Building lag machines or using modified clients to lag the server</li>
           <li>Abusing vulnerabilities of the login system</li>
-          <li>Using inappropriate username or skin</li>
-        </ul>
+          <li>Using inappropriate username or skin, or creating other offensive in-game content</li>
+          <li>Creating chunk-loaders which can't be deactivated, and leave them on while being away from the server</li>
+        </ol>
         The punishment will be based on the severity of the problem,
-        and can be executed by the server admin "gXLg" without
-        any further explanations.
+        and can be executed by the server admin (me) without any further explanations.
+        <br>
+        <br>
+
+        4. Following behaviour is welcome:
+        <ol>
+          <li>Helping other players with builds</li>
+          <li>Offering or exchanging resources</li>
+          <li>Building a base for yourself or your team</li>
+          <li>Keeping bases far enough from each other to allow each base owner to manage a fair share of territory</li>
+        </ol>
       </div>
 
       <div>

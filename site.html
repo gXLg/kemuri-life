@@ -158,6 +158,40 @@
       </div>
 
       <div>
+        <h3>Kemuri Features</h3>
+        Kemuri Craft comes with a few modifications which don't
+        affect Vanilla gameplay too much. They are made to address
+        certain issues and server-specific mechanics.
+        <h4>Login System</h4>
+        Since you can play on Kemuri without a license, a login system
+        with passwords was implemented, which hides player's position,
+        inventory and dimension when not logged in.
+        <h4>Claim Forging</h4>
+        To allow for authentic lore items to exist, forging system
+        on Kemuri Craft was expanded to allow players to claim
+        items they have forged. A claimed item can only be further renamed,
+        enchanted or have armor trims applied to it by the claim author.
+        <br>
+        This creates a possibilty to sign items and verify their authenticity,
+        like signed books.
+        <br>
+        You can claim an item, which was used in the anvil
+        with the <code>/claim &lt;color&gt;</code> command. This will add
+        "Forged by &lt;player name&gt;" to the item lore in your main hand
+        in the specified color.
+        <h4>Cramming AI</h4>
+        When over 100 entities are crammed into a single block,
+        their <code>NoAI</code> flag is being set to <code>true</code>.
+        This reduces lag for things like egg farms and mob suppressors.
+        <h4>Chunk Ticketing</h4>
+        1.21.5 is affected by this bug: <a href="https://bugs.mojang.com/browse/MC/issues/MC-297591">MC-297591: Ender pearls can unexpectedly come to a halt</a>.
+        This bug was fixed on Kemuri by modifying chunk loading logic
+        to disable chunk tickets expiration before the chunk is fully loaded.
+        <br>
+        It fixes issues with ender pearl cannons and chunk loaders.
+      </div>
+
+      <div>
         <h3>Disclaimer</h3>
         Neither I nor the project Kemuri Craft are affiliated with Minecraft or Cloudflared.
         The responsibility of using this project and their actions within it

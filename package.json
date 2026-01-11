@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/gXLg/kemuri-life#readme",
   "dependencies": {
-    "express": "^5.1.0"
+    "express": "^5.2.0"
   }
 }
